@@ -6,7 +6,7 @@
 ### 2. 更新のルール
 2. [更新のルール](https://github.com/takekgit/hello-nodejs/wiki/2.-更新のルール)
 ### 3. 具体的活用方法
-3. [更新のルール](https://github.com/takekgit/hello-nodejs/wiki/3.-具体的活用方法)
+3. [具体的活用方法](https://github.com/takekgit/hello-nodejs/wiki/3.-具体的活用方法)
 
 
 
