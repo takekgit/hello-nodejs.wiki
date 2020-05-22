@@ -6,3 +6,7 @@
 ### 2. 更新のルール
 
 ### 3. 具体的活用方法
+
+1. ああ
+1. いい
+https://github.com/takekgit/hello-nodejs/wiki/New-Page
