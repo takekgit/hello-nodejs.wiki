@@ -7,5 +7,5 @@
 
 ### 3. 具体的活用方法
 
-1. [Wikiの活用](https://github.com/takekgit/hello-nodejs/wiki/New-Page)
+1. [Wikiの活用](https://github.com/takekgit/hello-nodejs/wiki/1.Wikiの活用)
 
